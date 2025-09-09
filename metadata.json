@@ -1,0 +1,5 @@
+{
+  "name": "IPIAK",
+  "description": "An interactive web application for learning the Shuar language, inspired by modern language-learning platforms. Users watch a short video, listen to a phrase, and complete a sentence by choosing the correct word from a list.",
+  "requestFramePermissions": []
+}
